@@ -3,6 +3,7 @@
 [![Lean 4.34.1](https://img.shields.io/badge/Lean-4.34.1-blue.svg)](https://github.com/leanprover/lean4/releases/tag/v4.34.1)
 [![Dual-Kernel Verified](https://img.shields.io/badge/Dual--Kernel-Lean%204%20%2B%20Rust%20nanoda__bin-brightgreen.svg)](#dual-kernel-verification)
 [![Zero Sorry](https://img.shields.io/badge/sorry-0-brightgreen.svg)](#dual-kernel-verification)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24818007.svg)](https://doi.org/10.5281/zenodo.24818007)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 Formally verified Lean 4.34.1 + Mathlib proofs of **five pure-Mathlib headline theorems** on uniform spectral gaps (one-dimensional quantum many-body mass gaps) of periodic spin-1 quantum spin chains, independently verified by both the Lean 4.34.1 default kernel and the independent Rust [`nanoda_bin`](https://github.com/ammkrn/nanoda_lib) kernel via `comparator` + `lean4export` (**zero `sorry`**, **zero `native_decide`**, standard axioms `propext` / `Classical.choice` / `Quot.sound` only).
