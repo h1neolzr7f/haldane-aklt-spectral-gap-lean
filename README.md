@@ -1,5 +1,6 @@
 # Dual-Kernel Verified Spectral Gaps of Periodic Spin-1 Quantum Chains
 
+[![Lean 4.34.1 & Python CI](https://github.com/h1neolzr7f/haldane-aklt-spectral-gap-lean/actions/workflows/lean_ci.yml/badge.svg)](https://github.com/h1neolzr7f/haldane-aklt-spectral-gap-lean/actions/workflows/lean_ci.yml)
 [![Lean 4.34.1](https://img.shields.io/badge/Lean-4.34.1-blue.svg)](https://github.com/leanprover/lean4/releases/tag/v4.34.1)
 [![Dual-Kernel Verified](https://img.shields.io/badge/Dual--Kernel-Lean%204%20%2B%20Rust%20nanoda__bin-brightgreen.svg)](#dual-kernel-verification)
 [![Zero Sorry](https://img.shields.io/badge/sorry-0-brightgreen.svg)](#dual-kernel-verification)
@@ -100,3 +101,15 @@ See `reports/AUDIT.md` and `reports/palomar_audit.json` for the complete dual-ke
 ## Citation
 
 Litang Academic Club (理塘学术俱乐部), *Dual-Kernel Verified Spectral Gaps of Periodic Spin-1 Quantum Chains: Unconditional AKLT Gap ($\gamma_L \ge 1/6$), Finite-Dimensional Trotter Spatial Transfer, and a $12\times$ Sharper Asymmetric Haldane Purity Bootstrap*, December 2026.
+
+> **Follow-up**: See also **[quantum-mass-gap-locality-lean](https://github.com/h1neolzr7f/quantum-mass-gap-locality-lean)** (DOI `10.5281/zenodo.24827264`), which combines this periodic AKLT uniform gap ($\gamma_L \ge 1/6$) with unconditional Lieb–Robinson bounds, contour-free real-Gaussian Hastings exponential clustering, and the spin-$1/2$ LSM / all-half-integer Affleck–Lieb dichotomy.
+
+## For Reviewers & Automated Agents (Machine-Readable Verification)
+
+- **Independent CI Build & Axiom Audit**: [GitHub Actions (`lean_ci.yml`)](https://github.com/h1neolzr7f/haldane-aklt-spectral-gap-lean/actions/workflows/lean_ci.yml) rebuilds `HaldaneGap` and `Solution` on clean `ubuntu-latest` against pinned [`lake-manifest.json`](lake-manifest.json) (`mathlib v4.34.1`, rev `d13f23b723b8a846827a245b89c10fc7d3f11612`), audits zero `sorry`/`native_decide`, checks `#print axioms` (`propext`, `Classical.choice`, `Quot.sound` only), and runs [`scripts/probe_haldane_aklt.py`](scripts/probe_haldane_aklt.py).
+- **Zero-TCB Formal Statements**: [`Challenge.lean`](Challenge.lean) (5 pure-Mathlib theorems) vs. [`Solution.lean`](Solution.lean); dual-kernel audit (`Lean 4.34.1` + Rust `nanoda_bin`) recorded in [`reports/AUDIT.md`](reports/AUDIT.md).
+- **Direct Preprint & DOI Verification (Agent-Friendly, No Browser PoW Gate)**:
+  - Zenodo public JSON API: `https://zenodo.org/api/records/24818007` (Concept DOI `10.5281/zenodo.24818006`)
+  - Zenodo record page: `https://zenodo.org/records/24818007`
+  - GitHub Release & PDF mirror: `https://github.com/h1neolzr7f/haldane-aklt-spectral-gap-lean/releases/tag/v1.0.0`
+  - Full Club Catalog (`llms.txt`): `https://h1neolzr7f.github.io/litang-academic-club/llms.txt`

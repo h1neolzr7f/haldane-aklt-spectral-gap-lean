@@ -1,4 +1,4 @@
-name = "haldane-aklt-spectral-gap"
+name = "HaldaneGap"
 version = "1.0.0"
 defaultTargets = ["HaldaneGap", "Solution"]
 
